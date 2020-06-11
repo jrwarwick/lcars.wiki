@@ -1,11 +1,21 @@
 This is just my private notebook for brainstorming, TODO-s, arguing with myself, goofing about,etc.
 
 
-HTML Tables handled as cartesian grid map, include example with brackets
+HTML Tables handled both as:
+ * Cartesian grid map, include example with brackets
+ * border-less aligned "spreadsheet" grid
 
-some kind of basic typical modal popup dialog. Consider the impact of poping up/overlapping/reflow. 
+some kind of basic typical modal popup dialog. Consider the impact of popping up/overlapping, getting a safe reflow. 
 maybe even have a little bit of optional popup logic that will look for and prioritize a certain id/class to toggle out, 
 but then fall back to just overlapping a corner, but also try to match existing grid increments so we don't get chunks hanging out from underneath.
+
+animation module: optional inclusion. 
+ * some jquery effects animation like routines for text streaming, highlighting, and maybe some randomization options. 
+ * Gentle, but quick fade-in and fade-out to/from black
+ * progress bar, warp engine pulsing type thing
+ * scan sweep
+
+microtemplating (or vanilla, there is now an html5 template spec!) examples
 
 featured projects:
 volunteer usages ? maybe we get a lot of crap this way though. ask Joern. 
