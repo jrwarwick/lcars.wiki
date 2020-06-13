@@ -11,6 +11,8 @@ some kind of basic typical modal popup dialog. Consider the impact of popping up
 maybe even have a little bit of optional popup logic that will look for and prioritize a certain id/class to toggle out, 
 but then fall back to just overlapping a corner, but also try to match existing grid increments so we don't get chunks hanging out from underneath.
 
+responsive multi column, graceful reflow to single column template
+
 animation module: optional inclusion. 
  * some jquery effects animation like routines for text streaming, highlighting, and maybe some randomization options. 
  * Gentle, but quick fade-in and fade-out to/from black
