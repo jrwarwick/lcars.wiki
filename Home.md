@@ -2,31 +2,40 @@ This is just my private notebook for brainstorming, TODO-s, arguing with myself,
 
 ***
 
+##Elements/Components to create styling rules for, and then demo/doc:
 
 HTML Tables handled both as:
  * Cartesian grid map, include example with brackets
- * border-less aligned "spreadsheet" grid
+ * border-less aligned "spreadsheet" grid, "real", original-intent for tables.
+   * e.g., https://photos.google.com/share/AF1QipP3NHUTywmTJ7FTf9KGipFpXmVIG7bs9sRm5Zen1u9tlSHokvJQTGJN0COFu-zuyA/photo/AF1QipN4dSmdl7K1x34TLcyq9wQdzxr39yjA87h-EqcD?key=bmpuV2tXekQwcUF2eXVBTGlyT3dHUGxpY1pIeXln
+   * respect the Grid (i.e., table should fill in grid-size increments)
 
-some kind of basic typical modal popup dialog. Consider the impact of popping up/overlapping, getting a safe reflow. 
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl  ==>  https://photos.google.com/share/AF1QipP3NHUTywmTJ7FTf9KGipFpXmVIG7bs9sRm5Zen1u9tlSHokvJQTGJN0COFu-zuyA/photo/AF1QipPu6DKvofLVl29byjBAAYevKCDjDxGLSlqSltgA?key=bmpuV2tXekQwcUF2eXVBTGlyT3dHUGxpY1pIeXln
+	and/or: OL/UL/dt-dd width-first. displays items LR then wraps down a line and repeats, responsively reflowing. ideally according to grid.
+
+
+Some kind of basic typical modal popup dialog. Consider the impact of popping up/overlapping, getting a safe reflow. 
 maybe even have a little bit of optional popup logic that will look for and prioritize a certain id/class to toggle out, 
 but then fall back to just overlapping a corner, but also try to match existing grid increments so we don't get chunks hanging out from underneath.
 
-responsive multi column, graceful reflow to single column template
+Responsive multi column, graceful reflow to single column template
 
-animation module: optional inclusion. 
+Animation module: optional inclusion. 
  * some jquery effects animation like routines for text streaming, highlighting, and maybe some randomization options. 
  * Gentle, but quick fade-in and fade-out to/from black
  * progress bar, warp engine pulsing type thing
  * scan sweep
 
-microtemplating (or vanilla, there is now an html5 template spec!) examples
+Microtemplating (or vanilla, there is now an html5 template spec!) examples
 
 
+## Miscellaneous/Meta things
 Capture and refine barjack's design rant
   add to it: current modern, standard design tropes, and their "equivalent" in lcars (e.g., tabs at the top)
   and/or css zen garden approach to semantic markup
 
-featured projects:
+Featured projects/things that use this project page:
 volunteer usages ? maybe we get a lot of crap this way though. ask Joern. 
 glitch.com template project
 oracle apex theme
@@ -37,3 +46,117 @@ explore polymer/web componenents and this project as possible partial refactorin
 Turns out CSS is now doing their own ootb built-in grid system:
   https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout
 Consider refactoring to use the "native" css grid system.
+
+
+Template/Starter library:
+Template Type 0: just blank with centered vert-and-horiz div
+
+Super-templates that can accommodate standard templates in the following ways:
+(and hopefully achieve with existing lcars-rows and columns
+```
+_________________   Simple 2-column: leftside-rightside 
+  SECTOR|  SECTOR  
+        |
+        |
+________|________
+
+
+________________  Simple 2-row: top, bottom
+    SECTOR
+----------------
+    SECTOR
+________________
+
+
+________________  Two-col subdivide on top,
+SECTOR|   SECTOR  all the way across on the bottom
+------+---------
+    SECTOR
+________________
+
+
+
+________________  Two-col subdivide on bottom,
+  SECTOR          all the way across on the top
+------+---------
+SECTOR|   SECTOR    
+______|_________
+
+
+________________  Quarters
+ SECTOR | SECTOR  
+--------+-------
+ SECTOR | SECTOR
+________________
+
+```
+
+Then each SECTOR is one of these (in a container div):
+Template types 2-5 need a Left-facing and Right-facting variant
+"region"/"sector" terminology.
+
+```
+ _   _________________   _
+(_| |_________________| |_)
+
+     Type 1 Template
+
+
+ _   _________________   _
+(_| |_________________| |_)
+
+
+
+  _____________________   _
+ /    _________________| |_)
+/    /
+|   |
+|   |  Type 2 Template
+|   |
+|   |
+|   |
+ \   \_________________   _
+  \____________________| |_)
+  
+
+  
+ ___ 
+|   |        Type 3 Template
+\   \_______________________
+ \__________________________|
+  __________________________
+ /    ______________________|
+/    /
+|   |
+|   |  
+|   |
+|___|
+
+
+
+ _____      _______________
+|     \    /               |
+|____  \  / _______________|
+     \ | | /
+     | | | | Type 4 Template
+     | | | |  
+     | | | |
+     | | | |
+     | | | |
+ ____/ | |  \______________
+|______/  \________________|
+  
+
+
+           _________________
+          /                 |
+         /   _______________|
+         |  /
+         | |  Type 5 Template 
+         | |  
+         | |
+         | |
+         | |
+ _______/  |
+|_________/ 
+```
