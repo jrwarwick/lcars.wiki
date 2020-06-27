@@ -1,8 +1,22 @@
 This is just my private notebook for brainstorming, TODO-s, arguing with myself, goofing about,etc.
 
 ***
+## Expanding existing features
 
-##Elements/Components to create styling rules for, and then demo/doc:
+Audio module: 
+ * new JS lcarsAudio Module Play Functions:  
+   * Processing() chlrllLrrrLrlrlrrb
+   * InputOutput() (a.k.a. scrolling?) drdrrdrdrdrdrdrdrdr
+   * ChannelOpen() & ChannelClosed()
+   * Hailing
+   * UserInquery()/ConfirmationRequired()
+   * Confirm() / Cancel()
+ * Maybe have alternating instances of high-frequency-usage sounds. Such as: have two button press sounds so they can overlap just a smidge during rapid button pressing frenzies (instead of having one button press sound just get missed). Would need also a global/module variable to alternate on every event trigger.
+
+SVG Geometry
+ * ?
+
+## Elements/Components to create styling rules for, and then demo/doc:
 
 HTML Tables handled both as:
  * Cartesian grid map, include example with brackets
