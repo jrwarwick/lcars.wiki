@@ -41,8 +41,9 @@ Animation module: optional inclusion.
  * progress bar, warp engine pulsing type thing
  * scan sweep
 
-Microtemplating (or vanilla, there is now an html5 template spec!) examples
+Microtemplating (or vanilla, there is now an official open standard html5 template spec!) examples
 
+Documented mentions/recommendations (probably not Stylus code for now) of letterspacing and worspacing and line-height adjustments for a few different alternative fonts and where to get the fonts.
 
 ## Miscellaneous/Meta things
 Capture and refine barjack's design rant
