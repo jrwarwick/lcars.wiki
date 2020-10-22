@@ -35,6 +35,14 @@ but then fall back to just overlapping a corner, but also try to match existing 
 
 Responsive multi column, graceful reflow to single column template
 
+Lcars_mode module: optional include
+Distinct from animation, I think.
+ .SetRedAlert apply css classes to everything to make everything red. Or maybe just a desaturation and recolor in filters?
+ .SetDisabled apply greyed out to everything and deny beeps actions
+ .setGlitchy text scramble, a few random colors
+ .SetNominal clear everything Any other mode may have done
+
+
 Animation module: optional inclusion. 
  * some jquery effects animation like routines for text streaming, highlighting, and maybe some randomization options. 
  * Gentle, but quick fade-in and fade-out to/from black
