@@ -1,10 +1,11 @@
-## quality control testing tools and techniques:
+###  quality control testing tools and techniques:
 find "undefined" classes:
 https://gist.github.com/kdzwinel/426a0f76f113643fa285
   but maybe fork that and have it ignore *-audio classes, since they would not normally have any visual style rules associated.
 
 
-Probably just needs to be a gist, but anyway, here is (note, upstream) gh-pages update/refresh procedure:
+Probably just needs to be a gist, but anyway, here is (note, upstream) 
+### gh-pages update/refresh procedure:
 
 ```
 pushd $(git rev-parse --show-toplevel)
