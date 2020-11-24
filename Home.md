@@ -183,3 +183,8 @@ Template types 2-5 need a Left-facing and Right-facting variant
  _______/  |
 |_________/ 
 ```
+
+
+### maybe some other day
+Trapezoid element via css alone:
+https://jsfiddle.net/esedic/yf3095ya/
