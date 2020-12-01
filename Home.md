@@ -11,7 +11,8 @@ Audio module:
    * Hailing
    * UserInquery()/ConfirmationRequired()
    * Confirm() / Cancel()
- * Maybe have alternating instances of high-frequency-usage sounds. Such as: have two button press sounds so they can overlap just a smidge during rapid button pressing frenzies (instead of having one button press sound just get missed). Would need also a global/module variable to alternate on every event trigger.
+ * Maybe have alternating instances/channels of high-frequency-usage sounds. Such as: have two button press sounds so they can overlap just a smidge during rapid button pressing frenzies (instead of having one button press sound just get missed). Would need also a global/module variable to alternate on every event trigger.
+ * look into xenziffen modifications with caching and background loop option
 
 SVG Geometry
  * ?
@@ -35,7 +36,7 @@ but then fall back to just overlapping a corner, but also try to match existing 
 
 Responsive multi column, graceful reflow to single column template
 
-Lcars_mode module: optional include
+"LCARS_mode" module: optional include
 Distinct from animation, I think.
  .SetRedAlert apply css classes to everything to make everything red. Or maybe just a desaturation and recolor in filters?
  .SetDisabled apply greyed out to everything and deny beeps actions
@@ -188,3 +189,7 @@ Template types 2-5 need a Left-facing and Right-facting variant
 ### maybe some other day
 Trapezoid element via css alone:
 https://jsfiddle.net/esedic/yf3095ya/
+
+
+## References and Examples and Inspirations
+https://cran.r-project.org/web/packages/lcars/readme/README.html
