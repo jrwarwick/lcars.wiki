@@ -11,7 +11,7 @@ Probably just needs to be a gist, but anyway, here is (note, upstream)
 pushd $(git rev-parse --show-toplevel)
 
 git fetch
-git checkout master
+git checkout main
 git pull
 
 git branch -vv ; git status -vv
