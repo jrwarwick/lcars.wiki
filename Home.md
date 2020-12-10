@@ -1,4 +1,4 @@
-This is just my private notebook for brainstorming, TODO-s, arguing with myself, goofing about,etc.
+This is just my personal notebook for brainstorming, TODO-s, arguing with myself, goofing about,etc.
 
 ***
 ## Expanding existing features
@@ -65,7 +65,11 @@ glitch.com template project
 oracle apex theme
 pure, and highly semantic markup
 
-explore polymer/web componenents and this project as possible partial refactoring
+explore polymer/web components and this project as possible partial refactoring
+
+Really read and harvest from here: https://github.com/AllThingsSmitty/css-protips#readme
+
+It seems to me that Bulma css framework is the most genetically similar framework. Grok it some and see what we should/could be doing. Include it in our readme explanations.
 
 Turns out CSS is now doing their own ootb built-in grid system:
   https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout
